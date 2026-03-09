@@ -45,7 +45,7 @@
 <!-- SOCIALS -->
 <h2 align="center">🌐 Let's Connect</h2>
 <p align="center">
-  <a href="https://github.com/SAKSHaTHOR">
+  <a href="https://github.com/SakshatWalishetti">
     <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/sakshat-walishetti-4132a1257/">
@@ -70,8 +70,8 @@
 <!-- STATS -->
 <h2 align="center">📊 GitHub Stats</h2>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SAKSHaTHOR&show_icons=true&theme=tokyonight&count_private=true" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=SAKSHaTHOR&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SakshatWalishetti&show_icons=true&theme=tokyonight&count_private=true" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=SakshatWalishetti&theme=tokyonight" height="160" />
 </p>
 
 ---
